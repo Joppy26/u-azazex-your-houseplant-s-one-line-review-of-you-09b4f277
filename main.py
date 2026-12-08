@@ -11,7 +11,7 @@ import os
 
 ENTRY = ("Annual review: waters me on a schedule only he understands, keeps "
          "me in 'bright indirect light' (a dark corner), and calls my brown "
-         "tips 'character.' I am, frankly, carrying this apartment.")
+         "tips 'character.' Frankly, I am carrying this apartment.")
 
 
 def main():
